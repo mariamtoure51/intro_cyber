@@ -23,14 +23,14 @@ sudo mkdir /home/"$user3"/projects
 echo Created directory for "$user3".
 # Creates homework and projects directories in users home directory.
 
-sudo touch homework1 /home/"$user1"/homework && echo "My Answers" > homework1 /home/"$user1"/homework
-echo Created file and echoed "My Answers" in file.
+sudo touch /home/"$user1"/homework/homework1 && echo "My Answers" | sudo tee /home/"$user1"/homework/homework1
+echo Created file and echoed My Answers in file.
 # Creates a file names 'homework1' in "$user1" homework directory and echos the line "My Answers"
 
-sudo ln homework1 /home/"$user2"/homework/
+sudo ln /home/"$user1"/homework/homework1 /home/"$user2"/homework/homework1
 # Creates a hard link  from homework1 in User 2s homework directory to homework1 in User 1s homework directory.
-
-sudo ln -s homework1 /home/"$user3"/homework
+echo Created hard link
+sudo ln -s /home/"$user1"/homework/homework1 /home/"$user3"/homework/homework1
 echo Created symbolic link
 
 echo Completed setup.
