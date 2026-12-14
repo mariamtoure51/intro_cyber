@@ -36,7 +36,7 @@ echo "compressing "$FILE" with bzip2."
 # compresses "$FILE" with bzip2.
 
 elif [[ "$COMPRESSION" == ZIP ]]; then
- zip "$FILE".zip "$ZIP" 
+ zip "$ZIP" "$FILE" 
 echo "compressing "$FILE" to "$ZIP" with zip."
 # compresses "$FILE" to "$ZIP" with zip.
 
