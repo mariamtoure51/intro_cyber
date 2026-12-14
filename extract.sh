@@ -19,16 +19,22 @@ if [[ ! -f $HASH ]]; then
 fi
 
 if [[ "$ARCHIVE" == *.gz ]]; then
-    # TODO: DECOMPRESS $ARCHIVE USING GZIP
+  gunzip "$ARCHIVE".gz  # TODO: DECOMPRESS $ARCHIVE USING GZIP
+echo "decompressing "$ARCHIVE" with gzip."
+# decompresses "$ARCHIVE" with gzip.
 
 elif [[ "$ARCHIVE" == *.xz ]]; then
-    # TODO: DECOMPRESS $ARCHIVE USING XZ
+xz -d "$ARCHIVE".xz    # TODO: DECOMPRESS $ARCHIVE USING XZ
+echo "decompressing "$ARCHIVE" with xz."
+# decompresses "$ARCHIVE" with xz.
 
 elif [[ "$ARCHIVE" == *.bz2 ]]; then
-    # TODO: DECOMPRESS $ARCHIVE USING BZIP2
+  bzip2 -d "$ARCHIVE" # TODO: DECOMPRESS $ARCHIVE USING BZIP2
+echo "decompressing "$ARCHIVE" with bzip2"
+# decompresses "$ARCHIVE" with bzip2.
 
 elif [[ "$ARCHIVE" == *.zip ]]; then
-    # TODO: DECOMPRESS $ARCHIVE USING ZIP
+ unzip "$ARCHd2R1412   # TODO: DECOMPRESS $ARCHIVE USING ZIP
 
 elif [[ "$ARCHIVE" == *.tar ]]; then
     # TODO: EXTRACT $ARCHIVE USING TAR WITH DECOMPRESSION
