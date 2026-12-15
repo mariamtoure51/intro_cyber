@@ -21,7 +21,7 @@ echo "computing the md5sum of "$FILE and storing it into "$HASH"
 
 
 if [[ "$COMPRESSION" == GZIP ]]; then
- gzip "$FILE"   
+ gzip $FILE   
 echo "compressing "$FILE" with gzip."
 # compresses "$FILE" with gzip.
 
@@ -41,7 +41,7 @@ echo "compressing "$FILE" to "$ZIP" with zip."
 # compresses "$FILE" to "$ZIP" with zip.
 
 elif [[ "$COMPRESSION" == TAR ]]; then
- tar -rf "$FILE" "$ARCHIVE"   
+ tar -rf $ARCHIVE $FILE
 else
     echo "ERROR: invalid compression format: $COMPRESSION"
     exit 1
