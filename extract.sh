@@ -19,13 +19,13 @@ if [[ ! -f $HASH ]]; then
 fi
 
 if [[ "$ARCHIVE" == *.gz ]]; then
-  gunzip "$ARCHIVE".gz  
+  gunzip "$ARCHIVE"  
 echo "decompressing "$ARCHIVE" with gzip."
 # decompresses "$ARCHIVE" with gzip.
 
 elif [[ "$ARCHIVE" == *.xz ]]; then
 xz -d "$ARCHIVE"    
-echo "decompressing "$ARCHIVE" with xz."
+echo "decompressing $ARCHIVE with xz."
 # decompresses "$ARCHIVE" with xz.
 
 elif [[ "$ARCHIVE" == *.bz2 ]]; then
@@ -34,12 +34,12 @@ echo "decompressing "$ARCHIVE" with bzip2"
 # decompresses "$ARCHIVE" with bzip2.
 
 elif [[ "$ARCHIVE" == *.zip ]]; then
- unzip $ARCHIVE  
+ unzip $ARCHIVE 
 echo "decompressed $ARCHIVE with zip."
 # decompresses $ARCHIVE with zip
 
 elif [[ "$ARCHIVE" == *.tar ]]; then
-tar -xzvf $ARCHIVE   
+tar -xvf $ARCHIVE   
 echo "extracting $ARCHIVE with tar decompression..."
 echo "done"
 # extracts $ARCHIVE using tar with decompression.
@@ -49,6 +49,6 @@ else
 fi
 
 md5sum $FILE > $HASH 
-echo "computing md5sum hash of $FILE and comparting it to $HASH..."
+echo "computing md5sum hash of $FILE and comparing it to $HASH..."
 echo "done"
 # computes the md5sum hash of $FILE and compares it to $HASH
