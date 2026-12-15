@@ -24,7 +24,7 @@ echo "decompressing "$ARCHIVE" with gzip."
 # decompresses "$ARCHIVE" with gzip.
 
 elif [[ "$ARCHIVE" == *.xz ]]; then
-xz -d "$ARCHIVE".xz    
+xz -d "$ARCHIVE"    
 echo "decompressing "$ARCHIVE" with xz."
 # decompresses "$ARCHIVE" with xz.
 
