@@ -39,7 +39,7 @@ echo "decompressed $ARCHIVE with zip."
 # decompresses $ARCHIVE with zip
 
 elif [[ "$ARCHIVE" == *.tar ]]; then
-tar -xvf $ARCHIVE   
+tar -xzf $ARCHIVE   
 echo "extracting $ARCHIVE with tar decompression..."
 echo "done"
 # extracts $ARCHIVE using tar with decompression.
@@ -48,7 +48,7 @@ else
     exit 1
 fi
 
-md5sum $FILE > $HASH 
+md5sum -c $HASH 
 echo "computing md5sum hash of $FILE and comparing it to $HASH..."
 echo "done"
 # computes the md5sum hash of $FILE and compares it to $HASH
